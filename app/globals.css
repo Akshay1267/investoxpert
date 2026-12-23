@@ -103,7 +103,7 @@
 
 @layer components {
   .container-page {
-    @apply mx-auto w-full max-w-[1196px] px-5 md:px-7;
+    @apply mx-auto w-full px-5 md:px-7 lg:px-10 xl:px-14 2xl:px-16;
   }
 
   .eyebrow {
