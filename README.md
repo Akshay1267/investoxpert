@@ -131,7 +131,6 @@ Assets are organized into subfolders that mirror the section that uses them:
 | `cities/`, `markets/` | City thumbnails in market and presence cards |
 | `insights/` | Insight article thumbnails |
 | `awards/` | Award badges and certificates |
-| `offices/` → see `presence`/backgrounds | Office imagery |
 | `events/` | Event card photos |
 | `journey/` | Banner and per-step illustrations for the buying journey |
 | `values/` | Value pillar visuals and team photo |
