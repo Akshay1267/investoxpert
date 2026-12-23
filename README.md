@@ -207,7 +207,7 @@ shadcn semantic tokens (`--background`, `--foreground`, `--primary`, `--muted`, 
 
 | Class | Purpose |
 | --- | --- |
-| `.container-page` | Full-width page container with responsive horizontal padding (`20px` → `64px` on wide screens) |
+| `.container-page` | Full-width page container with responsive horizontal padding (`20px` → `96px` on wide screens) |
 | `.eyebrow` | Small uppercase brand-colored section label |
 | `.plum-band` | Horizontal plum gradient band background |
 
