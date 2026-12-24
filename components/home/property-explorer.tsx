@@ -398,12 +398,12 @@ export function PropertyExplorer() {
       {/* Featured projects */}
       <section id="featured-projects" aria-labelledby="featured-heading" className="scroll-mt-6 py-12 lg:pt-16 lg:pb-10">
         <div className="container-page">
-          <div className="flex flex-col gap-5 lg:flex-row lg:items-start lg:justify-between lg:gap-6">
+          <div className="flex flex-col gap-5 xl:flex-row xl:items-start xl:justify-between xl:gap-6">
             <div>
               <p className="text-[15px] font-medium text-brand lg:text-[16px]">Feature Projects</p>
               <h2
                 id="featured-heading"
-                className="mt-1.5 flex items-center gap-2.5 text-[24px] font-semibold tracking-tight text-ink sm:text-[26px] lg:text-[27px] lg:whitespace-nowrap"
+                className="mt-1.5 flex items-center gap-2.5 text-[24px] font-semibold tracking-tight text-ink sm:text-[26px] lg:text-[27px] xl:whitespace-nowrap"
               >
                 Featured Project in Gurgaon
                 <Heart aria-hidden="true" className="size-5 shrink-0 fill-brand text-brand lg:size-6" />
@@ -413,7 +413,7 @@ export function PropertyExplorer() {
               </p>
             </div>
 
-            <div className="flex flex-wrap items-center gap-2 lg:flex-nowrap lg:justify-end lg:gap-2.5">
+            <div className="flex flex-wrap items-center gap-2 xl:flex-nowrap xl:justify-end xl:gap-2.5">
               {projectFilters.map((item) => {
                 const active = filter === item
                 return (
@@ -482,7 +482,7 @@ export function PropertyExplorer() {
                     <p className="mt-2 text-[16px] font-semibold text-ink">{property.price}</p>
                     <p className="mt-0.5 text-[13px] text-ink-soft">{property.bhk}</p>
 
-                    <div className="mt-2.5 flex items-center justify-between gap-1.5">
+                    <div className="mt-2.5 mb-4 flex flex-wrap items-center justify-between gap-x-1.5 gap-y-1">
                       <span className="text-[11px] whitespace-nowrap text-ink-soft">
                         Possession: {property.possession}
                       </span>
@@ -494,7 +494,7 @@ export function PropertyExplorer() {
                     <a
                       href={`${siteContact.emailHref}?subject=${encodeURIComponent(`Property enquiry: ${property.name}`)}`}
                       className={cn(
-                        'mt-4 flex h-10 items-center justify-between rounded-md px-4 text-[13.5px] font-medium text-white transition-colors',
+                        'mt-auto flex h-10 items-center justify-between rounded-md px-4 text-[13.5px] font-medium text-white transition-colors',
                         index === 0
                           ? 'bg-brand hover:bg-brand-deep'
                           : 'bg-[#9aa0a3] hover:bg-[#808689]',

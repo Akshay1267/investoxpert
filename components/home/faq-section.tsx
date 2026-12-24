@@ -83,12 +83,12 @@ export function FaqSection() {
 
         <div className="relative z-10 mt-10 mb-10 bg-faq px-6 py-9 lg:-mx-12 lg:mt-[68px] lg:mb-14 lg:w-[calc(100%+96px)] lg:px-16 lg:py-12">
           <div className="grid items-center gap-8 lg:grid-cols-[330px_minmax(0,1fr)] lg:gap-12">
-            <div className="flex items-center gap-6 lg:flex-col lg:items-start xl:flex-row xl:items-center">
+            <div className="flex items-center gap-4 sm:gap-6 lg:flex-col lg:items-start xl:flex-row xl:items-center">
               <span className="flex size-[76px] shrink-0 items-center justify-center rounded-full border-2 border-brand bg-[#fbe3e9] text-[40px] leading-none font-semibold text-brand lg:size-[92px] lg:text-[46px]">
                 ?
               </span>
               <div>
-                <h3 className="text-[20px] font-semibold whitespace-nowrap text-ink lg:text-[21px]">
+                <h3 className="text-[18px] font-semibold text-ink sm:text-[20px] lg:text-[21px] lg:whitespace-nowrap">
                   Still have questions?
                 </h3>
                 <p className="mt-2 max-w-[230px] text-[12.5px] leading-relaxed text-ink-soft">
